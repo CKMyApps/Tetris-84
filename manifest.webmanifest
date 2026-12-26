@@ -1,1 +1,25 @@
-{"id":"./","name":"Tetris 84 — CK My Apps","short_name":"Tetris 84","description":"Classic Elektronika 60-inspired falling-block puzzle for desktop and touch devices.","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#020602","theme_color":"#030803","icons":[{"src":"assets/tetris84-icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"assets/tetris84-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+{
+  "id": "/Tetris-84/index.html",
+  "name": "Tetris 84 — CK My Apps",
+  "short_name": "Tetris 84",
+  "description": "Classic Elektronika 60-inspired falling-block puzzle for desktop and touch devices.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#020602",
+  "theme_color": "#030803",
+  "icons": [
+    {
+      "src": "assets/tetris84-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/tetris84-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
